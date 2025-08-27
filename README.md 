@@ -1,0 +1,11 @@
+# Avro Phonetic for Ubuntu 24.04 with Ctrl+Space Shortcut
+
+This script installs **ibus-avro** for Bangla typing on Ubuntu 24.04 and sets **Ctrl+Space** as the shortcut to toggle between English and Bangla.
+
+## Installation
+
+```bash
+git clone https://github.com/YOUR-USERNAME/avro-phonetic-ubuntu.git
+cd avro-phonetic-ubuntu
+chmod +x install-avro-ctrlspace.sh
+./install-avro-ctrlspace.sh
