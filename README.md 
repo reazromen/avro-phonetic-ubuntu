@@ -5,7 +5,7 @@ This script installs **ibus-avro** for Bangla typing on Ubuntu 24.04 and sets **
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/avro-phonetic-ubuntu.git
+git clone https://github.com/reazromen/avro-phonetic-ubuntu
 cd avro-phonetic-ubuntu
 chmod +x install-avro-ctrlspace.sh
 ./install-avro-ctrlspace.sh
